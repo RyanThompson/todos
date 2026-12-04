@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "ryanthompson/todos",
     "type": "project",
-    "description": "\ud83e\uddc2 Golden Todos app \u2014 regenerated from SALLT streams:onboard kitchen-sink.",
+    "description": "🧂 Golden Todos app — regenerated from SALLT streams:onboard kitchen-sink.",
     "keywords": [
         "sallt",
         "streams",
@@ -16,7 +16,7 @@
         "laravel/tinker": "^2.10.1",
         "streams/api": "1.0.x-dev",
         "streams/core": "2.0.x-dev",
-        "streams/sdk": "dev-1.0#563babf4801b4058ce9a4fd82877314c26e74a71",
+        "streams/sdk": "1.0.x-dev",
         "streams/ui": "1.0.x-dev"
     },
     "require-dev": {
@@ -30,24 +30,24 @@
     },
     "repositories": [
         {
-            "type": "path",
-            "url": "../_packages/streams-api",
-            "options": { "symlink": true }
+            "type": "vcs",
+            "url": "https://github.com/laravel-streams/streams-core.git",
+            "no-api": true
         },
         {
-            "type": "path",
-            "url": "../_packages/streams-ui",
-            "options": { "symlink": true }
+            "type": "vcs",
+            "url": "https://github.com/laravel-streams/streams-sdk.git",
+            "no-api": true
         },
         {
-            "type": "path",
-            "url": "../_packages/streams-sdk",
-            "options": {
-                "symlink": true,
-                "versions": {
-                    "streams/sdk": "dev-1.0"
-                }
-            }
+            "type": "vcs",
+            "url": "https://github.com/laravel-streams/streams-api.git",
+            "no-api": true
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/laravel-streams/streams-ui.git",
+            "no-api": true
         }
     ],
     "autoload": {
